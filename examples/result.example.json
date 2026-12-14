@@ -1,0 +1,31 @@
+{
+  "case_id": "synthetic-interface-demo",
+  "cleaned_table": "cleaned.csv",
+  "quality_summary": {
+    "input_rows": 5,
+    "output_rows": 4,
+    "missing_cells": 1,
+    "invalid_cells": 1,
+    "duplicate_groups": 1,
+    "dropped_duplicate_rows": 1,
+    "unit_converted_cells": 3,
+    "issue_total": 9
+  },
+  "status": "completed_with_review_items",
+  "sources": [
+    {
+      "path": "examples/input.csv",
+      "sha256": "b630230808f1af8fe99d0d15dbc7207143c99062198f82fca934762538cd8a9f",
+      "locator": "synthetic CSV, records r1-r5"
+    }
+  ],
+  "uncertainty": [
+    "Record r2 contains the example missing token -999; its value remains unresolved and was not imputed.",
+    "Record r5 contains a nonnumeric source token; its value remains unresolved and was not imputed."
+  ],
+  "changes": {
+    "rules": "rules_resolved.json",
+    "cell_ledger": "changes.csv",
+    "row_audit": "row_audit.csv"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-interface-demo",
+  "output_contract": {
+    "properties": {
+      "cleaned_table": {
+        "type": "string",
+        "description": "Relative path to the cleaned table"
+      },
+      "quality_summary": {
+        "type": "object",
+        "description": "Selected actual run counts"
+      }
+    },
+    "required": ["cleaned_table", "quality_summary"]
+  }
+}

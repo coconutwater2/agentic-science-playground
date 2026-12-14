@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-interface-demo",
+  "source": {
+    "path": "input.csv",
+    "encoding": "utf-8",
+    "delimiter": ",",
+    "row_id_field": "record_id",
+    "column_map": {
+      "mean_concentration": "mean_concentration_mg_L"
+    }
+  },
+  "fields": {
+    "sample_id": {
+      "trim": true
+    },
+    "mean_concentration": {
+      "type": "decimal",
+      "missing_tokens": ["-999"],
+      "missing_action": "null",
+      "invalid_action": "null",
+      "thousands_separator": ",",
+      "unit": {
+        "source_unit": "µg/L",
+        "target_unit": "mg/L",
+        "scale": "0.001",
+        "offset": "0"
+      },
+      "valid_min": "0",
+      "valid_max": "2",
+      "out_of_range_action": "flag"
+    },
+    "reported_n": {
+      "type": "integer",
+      "invalid_action": "error"
+    }
+  },
+  "duplicates": {
+    "keys": ["sample_id"],
+    "action": "drop",
+    "keep": "first",
+    "key_normalization": {
+      "trim": true,
+      "casefold": true
+    },
+    "ignore_fields": ["record_id"],
+    "conflict_action": "flag",
+    "allow_missing_keys": false
+  },
+  "notes": [
+    "Synthetic interface example only; not a formal test case or prepared answer.",
+    "The source values are published-style aggregate transcriptions, not raw observations.",
+    "Missing and invalid values are intentionally left unresolved and are not imputed."
+  ]
+}

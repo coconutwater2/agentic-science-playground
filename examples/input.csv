@@ -1,0 +1,6 @@
+record_id,sample_id,mean_concentration,reported_n
+r1, S-01 ,1500,2
+r2,S-02,-999,3
+r3,S-03,"1,200",4
+r4,s-01,1500,2
+r5,S-04,not-a-number,5
