@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-visualization-interface",
+  "output_contract": {
+    "properties": {
+      "visualization_results": {"type": "string"},
+      "captions": {"type": "string"},
+      "reproducibility_manifest": {"type": "string"}
+    },
+    "required": ["visualization_results", "captions", "reproducibility_manifest"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "synthetic-visualization-interface",
+  "status": "completed_with_review_items",
+  "visualization_results": "visualization_results.json",
+  "captions": "captions.md",
+  "reproducibility_manifest": "run_manifest.json",
+  "sources": [
+    {
+      "locator": "examples/input.csv",
+      "role": "synthetic interface example"
+    }
+  ],
+  "uncertainty": [
+    "This is a synthetic interface example, not an official case or benchmark result."
+  ],
+  "changes": [
+    {
+      "step": "data_quality",
+      "detail": "Synthetic example: one authorized later exact duplicate is removed; one missing response is excluded only from mappings requiring it; no imputation."
+    }
+  ]
+}

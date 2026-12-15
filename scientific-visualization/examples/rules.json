@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-visualization-interface",
+  "source": {
+    "format": "csv",
+    "path": "input.csv",
+    "encoding": "utf-8",
+    "delimiter": ","
+  },
+  "missing_tokens": [""],
+  "exact_duplicate_action": "drop",
+  "columns": {
+    "id": {"type": "category"},
+    "date": {"type": "category"},
+    "group": {"type": "category"},
+    "response": {"type": "numeric", "unit": "synthetic score"},
+    "x": {"type": "numeric", "unit": "synthetic x unit"},
+    "y": {"type": "numeric", "unit": "synthetic y unit"}
+  },
+  "export": {
+    "width_mm": 85,
+    "height_mm": 65,
+    "dpi": 300,
+    "font_family": "DejaVu Sans",
+    "font_size": 9,
+    "formats": ["png", "pdf", "svg"]
+  },
+  "plots": [
+    {
+      "id": "xy_scatter",
+      "type": "scatter",
+      "x": "x",
+      "y": "y",
+      "group_by": "group",
+      "fit_line": true,
+      "panel": "A",
+      "title": "Synthetic association"
+    },
+    {
+      "id": "response_boxplot",
+      "type": "boxplot",
+      "x": "group",
+      "y": "response",
+      "group_order": ["A", "B", "C"],
+      "panel": "B",
+      "title": "Synthetic group distributions"
+    },
+    {
+      "id": "response_histogram",
+      "type": "histogram",
+      "x": "response",
+      "group_by": "group",
+      "bins": 6,
+      "density": false,
+      "panel": "C",
+      "title": "Synthetic response histogram"
+    },
+    {
+      "id": "response_bar",
+      "type": "bar",
+      "x": "group",
+      "y": "response",
+      "aggregate": "mean",
+      "error": "ci95",
+      "panel": "D",
+      "title": "Synthetic group means"
+    },
+    {
+      "id": "response_line",
+      "type": "line",
+      "x": "date",
+      "x_type": "datetime",
+      "datetime_format": "%Y-%m-%d",
+      "y": "response",
+      "group_by": "group",
+      "panel": "E",
+      "title": "Synthetic ordered series"
+    },
+    {
+      "id": "feature_heatmap",
+      "type": "correlation_heatmap",
+      "variables": ["response", "x", "y"],
+      "method": "pearson",
+      "panel": "F",
+      "title": "Synthetic pairwise correlations"
+    }
+  ],
+  "uncertainty": [
+    "Synthetic interface example only; no scientific conclusion or official benchmark result is implied."
+  ]
+}
