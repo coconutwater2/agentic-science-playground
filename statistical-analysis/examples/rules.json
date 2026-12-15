@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-stats-interface",
+  "source": {
+    "format": "csv",
+    "path": "input.csv",
+    "encoding": "utf-8",
+    "delimiter": ","
+  },
+  "missing_tokens": [""],
+  "exact_duplicate_action": "drop",
+  "alpha": 0.05,
+  "columns": {
+    "id": {"type": "category", "role": "record identifier"},
+    "group": {"type": "category", "role": "independent group"},
+    "response": {"type": "numeric", "unit": "synthetic score"},
+    "x": {"type": "numeric", "unit": "synthetic x unit"},
+    "y": {"type": "numeric", "unit": "synthetic y unit"}
+  },
+  "analyses": [
+    {
+      "id": "response_description",
+      "type": "describe",
+      "variables": ["response"],
+      "group_by": "group"
+    },
+    {
+      "id": "response_group_comparison",
+      "type": "compare",
+      "variable": "response",
+      "group_by": "group",
+      "method": "auto",
+      "group_order": ["A", "B", "C"],
+      "post_hoc": "welch_t",
+      "plot": true
+    },
+    {
+      "id": "xy_correlation",
+      "type": "correlation",
+      "variables": ["x", "y"],
+      "methods": ["pearson", "spearman"]
+    },
+    {
+      "id": "xy_regression",
+      "type": "regression",
+      "x": ["x"],
+      "y": "y",
+      "plot": true
+    }
+  ],
+  "uncertainty": [
+    "Synthetic interface example only; no scientific conclusion or official benchmark result is implied."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-stats-interface",
+  "output_contract": {
+    "properties": {
+      "analysis_results": {"type": "string"},
+      "quality_report": {"type": "string"},
+      "reproducibility_manifest": {"type": "string"}
+    },
+    "required": ["analysis_results", "quality_report", "reproducibility_manifest"]
+  }
+}

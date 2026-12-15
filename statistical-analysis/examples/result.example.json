@@ -1,0 +1,23 @@
+{
+  "case_id": "synthetic-stats-interface",
+  "analysis_results": "analysis_results.json",
+  "quality_report": "data_quality.json",
+  "reproducibility_manifest": "run_manifest.json",
+  "status": "completed_with_review_items",
+  "sources": [
+    {
+      "path": "examples/input.csv",
+      "sha256": "255a5f7e6d983cc2bf874f511ce9b5e59b5d2b6c6105fbe52fc3f2ac4d6883b5",
+      "locator": "synthetic CSV, 20 source records"
+    }
+  ],
+  "uncertainty": [
+    "Synthetic interface example only; no scientific conclusion or official benchmark result is implied.",
+    "One response value is missing and remains unimputed; one later exact duplicate is removed only under the example rule."
+  ],
+  "changes": {
+    "rules": "rules_resolved.json",
+    "data_issues": "data_issues.csv",
+    "row_audit": "row_audit.csv"
+  }
+}
