@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-multistep-interface",
+  "source": {"format": "csv", "path": "REWRITTEN_BY_PIPELINE"},
+  "missing_tokens": [""],
+  "exact_duplicate_action": "flag",
+  "columns": {
+    "group": {"type": "category"},
+    "response": {"type": "numeric", "unit": "synthetic score"},
+    "predictor": {"type": "numeric", "unit": "synthetic predictor unit"}
+  },
+  "export": {"width_mm": 85, "height_mm": 65, "dpi": 300, "font_family": "DejaVu Sans", "font_size": 9, "formats": ["png", "pdf", "svg"]},
+  "plots": [
+    {"id": "response_boxplot", "type": "boxplot", "x": "group", "y": "response", "group_order": ["A", "B", "C"], "panel": "A", "title": "Synthetic response distributions"},
+    {"id": "predictor_response_scatter", "type": "scatter", "x": "predictor", "y": "response", "group_by": "group", "fit_line": true, "panel": "B", "title": "Synthetic association"},
+    {"id": "response_mean_bar", "type": "bar", "x": "group", "y": "response", "aggregate": "mean", "error": "ci95", "panel": "C", "title": "Synthetic group means"}
+  ],
+  "uncertainty": ["Synthetic interface example; plots are not official benchmark artifacts."]
+}

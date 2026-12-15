@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-multistep-interface",
+  "source": {"format": "csv", "path": "input.csv", "encoding": "utf-8", "delimiter": ","},
+  "steps": [
+    {"id": "clean", "type": "clean", "rules": "clean.json"},
+    {"id": "statistics", "type": "statistics", "rules": "statistics.json", "depends_on": ["clean"], "source_from": {"step": "clean", "artifact": "cleaned.csv"}},
+    {"id": "visualization", "type": "visualization", "rules": "visualization.json", "depends_on": ["clean"], "source_from": {"step": "clean", "artifact": "cleaned.csv"}}
+  ],
+  "report": {"template": "report.template.md", "depends_on": ["clean", "statistics", "visualization"]},
+  "uncertainty": ["Synthetic interface example only; no formal case or comparison result."]
+}

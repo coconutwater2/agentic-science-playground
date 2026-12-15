@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-multistep-interface",
+  "source": {
+    "path": "input.csv",
+    "encoding": "utf-8",
+    "delimiter": ",",
+    "row_id_field": "record_id",
+    "column_map": {}
+  },
+  "fields": {
+    "group": {"trim": true, "categories": ["A", "B", "C"]},
+    "response": {"type": "decimal", "missing_tokens": [""], "missing_action": "null", "invalid_action": "null"},
+    "predictor": {"type": "decimal", "missing_tokens": [""], "missing_action": "null", "invalid_action": "null"}
+  },
+  "duplicates": {
+    "keys": ["record_id"],
+    "action": "drop",
+    "keep": "first",
+    "key_normalization": {"trim": true, "casefold": false},
+    "ignore_fields": [],
+    "conflict_action": "flag",
+    "allow_missing_keys": false
+  },
+  "notes": ["Synthetic multistep interface only; missing values are not imputed."]
+}

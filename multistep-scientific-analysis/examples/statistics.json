@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-multistep-interface",
+  "source": {"format": "csv", "path": "REWRITTEN_BY_PIPELINE"},
+  "missing_tokens": [""],
+  "exact_duplicate_action": "flag",
+  "columns": {
+    "group": {"type": "category"},
+    "response": {"type": "numeric", "unit": "synthetic score"},
+    "predictor": {"type": "numeric", "unit": "synthetic predictor unit"}
+  },
+  "alpha": 0.05,
+  "analyses": [
+    {"id": "response_descriptive", "type": "describe", "variables": ["response"], "group_by": "group"},
+    {"id": "group_welch_anova", "type": "compare", "method": "welch_anova", "variable": "response", "group_by": "group", "group_order": ["A", "B", "C"], "post_hoc": "welch_t", "alpha": 0.05},
+    {"id": "response_predictor_correlation", "type": "correlation", "variables": ["response", "predictor"], "methods": ["pearson"]}
+  ],
+  "uncertainty": ["Synthetic interface example only; no official result or scientific conclusion is implied."]
+}

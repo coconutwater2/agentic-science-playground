@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-multistep-interface",
+  "status": "completed_with_review_items",
+  "cleaned_data": "steps/clean/cleaned.csv",
+  "pipeline_results": "pipeline_results.json",
+  "report": "report.md",
+  "reproducibility_manifest": "run_manifest.json",
+  "sources": [{"locator": "examples/input.csv", "role": "synthetic multistep interface"}],
+  "uncertainty": ["Synthetic interface example only; not an official case or comparison result."],
+  "changes": [{"stage": "clean", "detail": "One authorized duplicate record_id was removed; one missing response remained unresolved and was excluded only from dependent mappings."}]
+}

@@ -1,0 +1,12 @@
+{
+  "case_id": "synthetic-multistep-interface",
+  "output_contract": {
+    "properties": {
+      "cleaned_data": {"type": "string"},
+      "pipeline_results": {"type": "string"},
+      "report": {"type": "string"},
+      "reproducibility_manifest": {"type": "string"}
+    },
+    "required": ["cleaned_data", "pipeline_results", "report", "reproducibility_manifest"]
+  }
+}
