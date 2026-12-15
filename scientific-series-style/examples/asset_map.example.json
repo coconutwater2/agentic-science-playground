@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-series-interface",
+  "assets": [
+    {"asset_id": "cell", "path": "assets/cell.svg", "sha256": "11554989b591df590abbed89c102b68f983c9115f393b9327ce6da6018ff411f", "semantic": "synthetic circular unit", "source": "input"},
+    {"asset_id": "molecule", "path": "assets/molecule.svg", "sha256": "827ef89bdfea20adddc762d2d0ad31ad636b0a910b21ab8dfd7750c0d014565e", "semantic": "synthetic hexagonal process unit", "source": "input"}
+  ],
+  "figure_assets": {
+    "figure_a": {"n_input": "cell", "n_process": "molecule", "n_output": "cell"},
+    "figure_b": {"n_control": "cell", "n_measure": "molecule", "n_report": "cell"}
+  }
+}

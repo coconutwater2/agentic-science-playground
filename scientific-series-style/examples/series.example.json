@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-series-interface",
+  "figures": [
+    {
+      "id": "figure_a",
+      "status": "completed",
+      "svg": "figures/figure_a.svg",
+      "png": "previews/figure_a.png",
+      "width_px": 1200,
+      "height_px": 800,
+      "orientation": "landscape",
+      "node_count": 3,
+      "preserve_node_ids": ["n_input", "n_process", "n_output"],
+      "preserve_edge_ids": ["e_input_process", "e_process_output"],
+      "preserve_text": ["Original figure A", "Input", "Process", "Output"],
+      "source_snapshot": "sources/figure_a.svg",
+      "source_sha256": "2dc8884043bce505b65a14a353104efea0839db9e3b85f50579d7d391115e173"
+    },
+    {
+      "id": "figure_b",
+      "status": "completed",
+      "svg": "figures/figure_b.svg",
+      "png": "previews/figure_b.png",
+      "width_px": 1200,
+      "height_px": 800,
+      "orientation": "landscape",
+      "node_count": 3,
+      "preserve_node_ids": ["n_control", "n_measure", "n_report"],
+      "preserve_edge_ids": ["e_control_measure", "e_measure_report"],
+      "preserve_text": ["Original figure B", "Control", "Measure", "Report"],
+      "source_snapshot": "sources/figure_b.svg",
+      "source_sha256": "c1b41c8ade0b281fbb1ab144c547f3cd7d1b787340893130a58a7171b1793d4c"
+    }
+  ]
+}

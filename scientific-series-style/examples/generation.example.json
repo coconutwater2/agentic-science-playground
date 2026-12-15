@@ -1,0 +1,8 @@
+{
+  "case_id": "synthetic-series-interface",
+  "calls": [
+    {"asset_id": "cell", "operation": "reuse", "tool": "input-copy", "reference_assets": ["sources/figure_a.svg"], "prompt": "", "output": "assets/cell.svg", "status": "completed"},
+    {"asset_id": "molecule", "operation": "reuse", "tool": "input-copy", "reference_assets": ["sources/figure_b.svg"], "prompt": "", "output": "assets/molecule.svg", "status": "completed"}
+  ],
+  "uncertainty": ["Synthetic reuse-only interface example; no image-generation call is claimed by this example manifest."]
+}

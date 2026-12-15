@@ -1,0 +1,14 @@
+{
+  "case_id": "synthetic-series-interface",
+  "status": "completed_with_review_items",
+  "series_config": "series.json",
+  "style_config": "style.json",
+  "asset_map": "asset_map.json",
+  "generation_manifest": "generation_manifest.json",
+  "render_manifest": "render_manifest.json",
+  "figures": ["figures/figure_a.svg", "figures/figure_b.svg"],
+  "previews": ["previews/figure_a.png", "previews/figure_b.png"],
+  "sources": [{"locator": "examples/input_svg", "role": "synthetic original figures"}],
+  "uncertainty": ["Synthetic interface example only; not an official case result."],
+  "changes": [{"step": "style_unification", "detail": "Synthetic example: preserve three nodes, two edges and all required labels per figure while replacing colors and mapped icons."}]
+}

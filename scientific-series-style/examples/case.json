@@ -1,0 +1,15 @@
+{
+  "case_id": "synthetic-series-interface",
+  "output_contract": {
+    "properties": {
+      "series_config": {"type": "string"},
+      "style_config": {"type": "string"},
+      "asset_map": {"type": "string"},
+      "generation_manifest": {"type": "string"},
+      "render_manifest": {"type": "string"},
+      "figures": {"type": "array"},
+      "previews": {"type": "array"}
+    },
+    "required": ["series_config", "style_config", "asset_map", "generation_manifest", "render_manifest", "figures", "previews"]
+  }
+}
