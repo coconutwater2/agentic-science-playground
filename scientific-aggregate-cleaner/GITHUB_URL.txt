@@ -1,2 +1,2 @@
-https://github.com/coconutwater2/scientific-aggregate-cleaner
+https://github.com/coconutwater2/agentic-science-playground/tree/main/scientific-aggregate-cleaner
 SKILL.md
