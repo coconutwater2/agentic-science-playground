@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-paper-ppt-interface",
+  "presentation_title": "Evidence-linked synthetic academic presentation",
+  "audience": "synthetic research group",
+  "minutes": 8,
+  "slide_limit": 5,
+  "status": "completed",
+  "output": "deck.pptx",
+  "template": {"path": "sources/template.pptx", "sha256": "__TEMPLATE_SHA256__", "start_mode": "template"},
+  "sources": {"paper": {"path": "sources/paper.pdf", "sha256": "__PAPER_SHA256__"}},
+  "default_font": "DejaVu Sans",
+  "fonts": {"DejaVu Sans": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"},
+  "evidence": [
+    {"id": "e_problem", "source": "paper", "page": 1, "locator": "p. 1, Problem", "quote": "Problem: Existing agents often detach slide claims from paper evidence.", "nature": "method"},
+    {"id": "e_method", "source": "paper", "page": 2, "locator": "p. 2, Method", "quote": "Method: Every slide claim must link to a page-specific quotation.", "nature": "method"},
+    {"id": "e_audit", "source": "paper", "page": 2, "locator": "p. 2, Audit", "quote": "An audit checks numeric values and evidence nature.", "nature": "method"},
+    {"id": "e_experiment", "source": "paper", "page": 3, "locator": "p. 3, Experiment", "quote": "Experiment: The synthetic example includes 5 slides and 8 evidence items.", "nature": "experiment"},
+    {"id": "e_result", "source": "paper", "page": 3, "locator": "p. 3, Result", "quote": "Result: All 5 slides retain page-level evidence.", "nature": "experiment"},
+    {"id": "e_fig1", "source": "paper", "page": 3, "locator": "p. 3, Fig. 1", "quote": "Fig. 1. Synthetic process from paper evidence to slide claim.", "nature": "illustration", "reference": "Fig. 1"},
+    {"id": "e_limit", "source": "paper", "page": 3, "locator": "p. 3, Limitation", "quote": "Limitation: This synthetic example does not estimate real presentation quality.", "nature": "limitation"},
+    {"id": "e_conclusion", "source": "paper", "page": 3, "locator": "p. 3, Conclusion", "quote": "Conclusion: Evidence mapping makes slide claims traceable.", "nature": "discussion"}
+  ],
+  "slides": [
+    {
+      "id": "s1", "kind": "problem", "layout": "Title Slide", "title": "Paper claims need page-level evidence",
+      "claim": "Paper claims need page-level evidence", "claim_type": "method", "evidence_ids": ["e_problem"],
+      "title_size": 30, "body_size": 20, "body_box_inches": [0.8, 4.4, 11.7, 1.2],
+      "bullets": [{"text": "Detached claims cannot be reliably audited.", "evidence_ids": ["e_problem"], "claim_type": "method"}],
+      "notes": {"transition": "I first define the audit failure before introducing the planning rule.", "emphasis": "The problem is lost provenance, not a lack of slide-generation software.", "backup_evidence_ids": ["e_problem"]}
+    },
+    {
+      "id": "s2", "kind": "method", "layout": "Title and Content", "title": "Every claim links to a page-specific quotation",
+      "claim": "Every claim links to a page-specific quotation", "claim_type": "method", "evidence_ids": ["e_method"],
+      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 12.1, 4.4],
+      "bullets": [{"text": "Numeric values and evidence nature are checked.", "evidence_ids": ["e_audit"], "claim_type": "method"}],
+      "notes": {"transition": "The next slide shows how this rule is instantiated in the synthetic example.", "emphasis": "A citation is accepted only when the quotation occurs on the stated PDF page.", "backup_evidence_ids": ["e_method", "e_audit"]}
+    },
+    {
+      "id": "s3", "kind": "result", "layout": "Title and Content", "title": "All 5 slides retain page-level evidence",
+      "claim": "All 5 slides retain page-level evidence", "claim_type": "general", "evidence_ids": ["e_result", "e_fig1"],
+      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 12.1, 4.4], "body_box_inches": [0.6, 1.8, 6.2, 4.4],
+      "bullets": [{"text": "The synthetic example includes 5 slides and 8 evidence items.", "evidence_ids": ["e_experiment"], "claim_type": "experiment"}],
+      "visual": {"evidence_id": "e_fig1", "page": 3, "rect": [60, 280, 550, 460], "box_inches": [7.0, 1.8, 5.8, 3.0]},
+      "notes": {"transition": "I separate the observed completion result from the process illustration.", "emphasis": "Fig. 1 explains the process and is not treated as experimental data.", "backup_evidence_ids": ["e_result", "e_experiment", "e_fig1"]}
+    },
+    {
+      "id": "s4", "kind": "limitation", "layout": "Title and Content", "title": "Synthetic validation does not estimate presentation quality",
+      "claim": "Synthetic validation does not estimate presentation quality", "claim_type": "limitation", "evidence_ids": ["e_limit"],
+      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 12.1, 4.4],
+      "bullets": [{"text": "This synthetic example does not estimate real presentation quality.", "evidence_ids": ["e_limit"], "claim_type": "limitation"}],
+      "notes": {"transition": "This boundary prevents the structural audit from becoming a quality overclaim.", "emphasis": "Real scientific accuracy still requires review against each actual paper.", "backup_evidence_ids": ["e_limit"]}
+    },
+    {
+      "id": "s5", "kind": "conclusion", "layout": "Title and Content", "title": "Evidence mapping makes slide claims traceable",
+      "claim": "Evidence mapping makes slide claims traceable", "claim_type": "general", "evidence_ids": ["e_conclusion"],
+      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 12.1, 4.4],
+      "bullets": [{"text": "Each page can be reviewed against its source location.", "evidence_ids": ["e_conclusion"], "claim_type": "general"}],
+      "notes": {"transition": "I close by returning to the review workflow rather than adding a new result.", "emphasis": "The reusable output is the page-to-evidence chain, not this synthetic finding.", "backup_evidence_ids": ["e_conclusion"]}
+    }
+  ]
+}

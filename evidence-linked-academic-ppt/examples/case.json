@@ -1,0 +1,19 @@
+{
+  "case_id": "synthetic-paper-ppt-interface",
+  "slide_limit": 5,
+  "slide_count": 5,
+  "required_slide_kinds": ["problem", "method", "result", "limitation", "conclusion"],
+  "output_contract": {
+    "properties": {
+      "deck_plan": {"type": "string"},
+      "evidence_text": {"type": "string"},
+      "deck_manifest": {"type": "string"},
+      "render_manifest": {"type": "string"},
+      "presentation": {"type": "string"},
+      "pdf": {"type": "string"},
+      "previews": {"type": "array"},
+      "evidence_map": {"type": "string"}
+    },
+    "required": ["deck_plan", "evidence_text", "deck_manifest", "render_manifest", "presentation", "pdf", "previews", "evidence_map"]
+  }
+}
