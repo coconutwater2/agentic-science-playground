@@ -1,0 +1,13 @@
+{
+  "case_id": "synthetic-bilingual-label-interface",
+  "status": "completed_with_review_items",
+  "layout": "layout.json",
+  "render_manifest": "render_manifest.json",
+  "generation_manifest": "generation_manifest.json",
+  "label_audit": "label_audit.json",
+  "figures": ["figures/bilingual.svg"],
+  "previews": ["previews/bilingual.png"],
+  "sources": [{"locator": "examples/original.svg", "role": "synthetic source figure"}],
+  "uncertainty": ["Synthetic interface example only; not an official case result."],
+  "changes": [{"step": "label_correction", "detail": "Replace only two target labels with the supplied Chinese-English text; retain all non-target graphics and note."}]
+}

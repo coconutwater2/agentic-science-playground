@@ -1,0 +1,19 @@
+{
+  "case_id": "synthetic-bilingual-label-interface",
+  "requested_language_versions": ["bilingual"],
+  "correct_labels": {
+    "label_temp": {"bilingual": ["温度", "Temperature"]},
+    "label_accel": {"bilingual": ["加速度", "Acceleration (m·s⁻²)"]}
+  },
+  "output_contract": {
+    "properties": {
+      "layout": {"type": "string"},
+      "render_manifest": {"type": "string"},
+      "generation_manifest": {"type": "string"},
+      "label_audit": {"type": "string"},
+      "figures": {"type": "array"},
+      "previews": {"type": "array"}
+    },
+    "required": ["layout", "render_manifest", "generation_manifest", "label_audit", "figures", "previews"]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "case_id": "synthetic-bilingual-label-interface",
+  "calls": [],
+  "uncertainty": ["Synthetic SVG example uses direct text replacement only; no image-generation call is claimed."]
+}

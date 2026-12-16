@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-bilingual-label-interface",
+  "canvas": {"width": 1000, "height": 650},
+  "source": {"path": "sources/original.svg", "sha256": "f6b69b6b6afa325b1ed0e5d1c41cd81fac51f7041c668fa965549d56e119dfd5", "format": "svg"},
+  "target_label_ids": ["label_temp", "label_accel"],
+  "protected_regions": [[100, 210, 800, 220]],
+  "versions": [
+    {
+      "id": "bilingual",
+      "language_mode": "bilingual",
+      "bilingual_order": "zh-en",
+      "status": "completed",
+      "svg": "figures/bilingual.svg",
+      "png": "previews/bilingual.png",
+      "labels": [
+        {
+          "id": "label_temp",
+          "box": [80, 45, 500, 150],
+          "align": "start",
+          "fill": "#1A1A1A",
+          "background_color": "#FFFFFF",
+          "line_height": 65,
+          "lines": [
+            {"text": "温度", "language": "zh", "font_family": "Noto Sans CJK SC", "font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", "font_size": 42},
+            {"text": "Temperature", "language": "en", "font_family": "DejaVu Sans", "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "font_size": 34}
+          ]
+        },
+        {
+          "id": "label_accel",
+          "box": [80, 485, 600, 150],
+          "align": "start",
+          "fill": "#1A1A1A",
+          "background_color": "#FFFFFF",
+          "line_height": 65,
+          "lines": [
+            {"text": "加速度", "language": "zh", "font_family": "Noto Sans CJK SC", "font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", "font_size": 42},
+            {"text": "Acceleration (m·s⁻²)", "language": "en", "font_family": "DejaVu Sans", "font_path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "font_size": 32}
+          ]
+        }
+      ]
+    }
+  ]
+}
