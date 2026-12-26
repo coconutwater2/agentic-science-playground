@@ -39,7 +39,7 @@
     {
       "id": "s3", "kind": "result", "layout": "Title and Content", "title": "All 5 slides retain page-level evidence",
       "claim": "All 5 slides retain page-level evidence", "claim_type": "general", "evidence_ids": ["e_result", "e_fig1"],
-      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 12.1, 4.4], "body_box_inches": [0.6, 1.8, 6.2, 4.4],
+      "title_size": 28, "body_size": 20, "body_box_inches": [0.6, 1.8, 6.2, 4.4],
       "bullets": [{"text": "The synthetic example includes 5 slides and 8 evidence items.", "evidence_ids": ["e_experiment"], "claim_type": "experiment"}],
       "visual": {"evidence_id": "e_fig1", "page": 3, "rect": [60, 280, 550, 460], "box_inches": [7.0, 1.8, 5.8, 3.0]},
       "notes": {"transition": "I separate the observed completion result from the process illustration.", "emphasis": "Fig. 1 explains the process and is not treated as experimental data.", "backup_evidence_ids": ["e_result", "e_experiment", "e_fig1"]}

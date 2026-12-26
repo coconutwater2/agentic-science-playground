@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-paper-ppt-interface",
+  "previous_version_id": "v001",
+  "new_version_id": "v002",
+  "previous_deck_sha256": "__PREVIOUS_DECK_SHA256__",
+  "preserve_terms": ["evidence"],
+  "edits": [
+    {
+      "operation": "replace_text",
+      "target": {
+        "slide_id": "s2",
+        "shape_name": "BODY",
+        "field": "bullet",
+        "bullet_index": 0,
+        "paragraph_index": 0,
+        "run_index": 0
+      },
+      "expected_text": "Numeric values and evidence nature are checked.",
+      "new_text": "Every number and evidence type is checked on its cited page.",
+      "evidence_ids": ["e_audit", "e_method"],
+      "claim_type": "method",
+      "reason": "Clarify the page-specific review criterion for a reviewer audience without changing the scientific claim."
+    }
+  ]
+}

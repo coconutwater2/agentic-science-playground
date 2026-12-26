@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-example-not-a-test-case",
+  "reason": "Demonstrate a local title and notes revision; not a formal test answer.",
+  "operations": [
+    {
+      "action": "update_title",
+      "slide": 2,
+      "text": "Example limitation — revised"
+    },
+    {
+      "action": "set_notes",
+      "slide": 2,
+      "text": "Revised example notes. Evidence: synthetic-source.pdf p. 1, example statement."
+    }
+  ]
+}

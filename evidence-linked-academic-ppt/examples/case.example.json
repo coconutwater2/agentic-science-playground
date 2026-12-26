@@ -1,0 +1,14 @@
+{
+  "case_id": "synthetic-example-not-a-test-case",
+  "operation": "generate",
+  "audience": "research peers",
+  "language": "en",
+  "duration_minutes": 2,
+  "slide_count": 2,
+  "template": "template.pptx",
+  "materials": ["synthetic-source.pdf"],
+  "output_contract": {
+    "required_fields": ["presentation", "evidence_map", "rendered_pdf", "status", "uncertainty"]
+  },
+  "note": "Synthetic interface illustration only. Runtime Agents must read the actual case and preserve its real output_contract."
+}

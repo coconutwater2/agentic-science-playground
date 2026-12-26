@@ -15,4 +15,4 @@ python3 scripts/validate_deck.py --output-dir "$OUT"
 
 预期生成 5 页可编辑 PPTX、5 页 PDF 和 5 张 PNG；8 个证据项均定位到实际合成论文页。第 3 页从 PDF 裁取 Fig. 1，保持宽高比和图注，并将它标为 `illustration`。
 
-依赖：`python-pptx==1.0.2`、`PyMuPDF==2.2`、Pillow、LibreOffice、`pdftoppm`；仅构建合成 PDF 时需要 ReportLab。示例结果中的 `completed_with_review_items` 明确保留“合成结构测试不能估计真实汇报质量”的不确定性。
+依赖：`python-pptx>=1.0,<2`、`PyMuPDF>=1.24,<3`、Pillow、LibreOffice、`pdftoppm`；合成 PDF 也由 PyMuPDF 生成，无需 ReportLab。示例结果中的 `completed_with_review_items` 明确保留“合成结构测试不能估计真实汇报质量”的不确定性。
