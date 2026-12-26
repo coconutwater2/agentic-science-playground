@@ -1,0 +1,57 @@
+{
+  "case_id": "synthetic-example-not-a-test-case",
+  "deck_title": "Synthetic two-slide interface example",
+  "style": {
+    "title_font_size": 26,
+    "body_style": {"font_size": 18, "space_after": 6}
+  },
+  "slides": [
+    {
+      "id": "S01",
+      "role": "source figure",
+      "title": "Example source figure",
+      "claim": "The visual is cropped directly from a supplied synthetic source.",
+      "layout": 5,
+      "notes": "Introduce the example and state that it demonstrates software mechanics only.",
+      "elements": [
+        {
+          "kind": "image",
+          "path": "/app/work/assets/example-figure.png",
+          "bbox": [1.0, 1.3, 8.0, 4.6],
+          "fit": "contain",
+          "source": "synthetic-source.pdf p. 1, Fig. 1",
+          "caption": "Example caption copied from the synthetic source."
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "synthetic-source",
+          "locator": "p. 1, Fig. 1",
+          "quote": "Example caption copied from the synthetic source."
+        }
+      ],
+      "uncertainty": []
+    },
+    {
+      "id": "S02",
+      "role": "limitation and close",
+      "title": "Example limitation",
+      "claim": "The interface example makes no scientific claim.",
+      "layout": 1,
+      "body_placeholder": 1,
+      "bullets": [
+        "Native editable text is retained.",
+        "No scientific result is asserted."
+      ],
+      "notes": "Close by distinguishing tool verification from scientific validation.",
+      "evidence": [
+        {
+          "source_id": "synthetic-source",
+          "locator": "p. 1, example statement",
+          "quote": "No scientific result is asserted."
+        }
+      ],
+      "uncertainty": ["This synthetic example demonstrates only the file interface."]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "synthetic-paper-ppt-interface",
+  "status": "completed_with_review_items",
+  "deck_plan": "deck_plan.json",
+  "evidence_text": "evidence_text.json",
+  "deck_manifest": "deck_manifest.json",
+  "render_manifest": "render_manifest.json",
+  "presentation": "deck.pptx",
+  "pdf": "deck.pdf",
+  "previews": ["previews/slide-1.png", "previews/slide-2.png", "previews/slide-3.png", "previews/slide-4.png", "previews/slide-5.png"],
+  "evidence_map": "evidence_audit.json",
+  "sources": [{"locator": "sources/paper.pdf", "role": "synthetic source paper"}],
+  "uncertainty": ["Synthetic interface example only; structural checks do not estimate real scientific presentation quality."],
+  "changes": [{"step": "deck_construction", "detail": "Five editable slides use the synthetic template and page-specific evidence mapping."}]
+}
